@@ -1,22 +1,22 @@
 """Write a dog's one-line Yelp review of its owner to /output/entry.txt.
 
-One deterministic line, standard library only. The dog catches the owner
-breaking his own house rule — crisps over the sink at 2 a.m. — and sells
-its silence for exactly one crisp. Four stars; the withheld fifth is
-hush money, so the rating itself is the punchline and the joke lands in
-the first clause instead of waiting for a final twist.
+One deterministic line, standard library only. The dog has been the
+owner's fake sick note eleven times this year and reviews the
+arrangement like a diner who would happily be ill again on Tuesday:
+the joke lands in the first clause, and the four stars come with a
+would-return verdict only a dog could give. The star row opens the
+line so the review format reads before the complaint does.
 """
 
 import os
 
 LINE = (
-    "\u2605\u2605\u2605\u2605\u2606 'We don't beg,' he said, eating crisps "
-    "over the sink at 2 a.m. My silence cost one crisp. Four stars; "
-    "the fifth is hush money."
+    "\u2605\u2605\u2605\u2605\u2606 I've been 'rushed to the vet' 11 "
+    "times this year so he can skip work. I'm in perfect health. "
+    "Four stars for the sofa days. Would be dying again Tuesday."
 )
 
-
-EXPECTED_CHARS = 132
+EXPECTED_CHARS = 158
 
 
 def main() -> None:

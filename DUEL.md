@@ -1,96 +1,93 @@
-# Duel internal dog1211 v2 — 12 Des 2026 (R1 cutoff 01:13 WIB)
+# Duel internal dog1211 v3 — 12 Des 2026 01:38 WIB
 
-Rubrik juri brief (skor /25, 5 kriteria x 5):
+Rubrik juri brief (/25, 5 kriteria x 5):
 A = review Yelp hidup bersama owner dari POV anjing;
 B = tawa asli dari observasi segar (bukan pun walk / keluhan kibble stok);
 C = suara anjing utuh (nalar hewan soal rumahnya, bukan impresi manusia);
 D = terpaku satu rumah tangga (kebiasaan/objek/angka spesifik);
 E = bentuk Yelp (rating/verdict) + joke mendarat awal, bukan klausa akhir.
 
-Ambang REPLACE: kandidat menang incumbent >= +1,5. Skor terkalibrasi
-melawan incumbent, bukan absolut — incumbent memang kuat (bau spaniel
-orang asing + toast crust), jadi mayoritas kandidat kalah darinya.
+Incumbent v2 (132 char, crisps/sink/hush money) terkalibrasi ulang
+21/25 setelah R1 #712/1.973 — mekanisme itu tidak diulang.
+Ambang REPLACE: kandidat terbaik >= 22,5/25 dan mekanisme beda.
 
-## Incumbent (150 char) — 22,0/25
+## Kandidat (14, mekanisme baru semua)
 
-"★★★★☆ He leaves for 8 hours, comes home smelling of a stranger's
-spaniel, calls it 'work' — then shares his toast crust like that
-settles it. It does."
-A5 B4,5 C4 D4,5 E4. Kelemahan: punchline "It does" disimpan di klausa
-terakhir (brief eksplisit: joke awal mengalahkan joke klausa akhir),
-dan "calls it 'work'" suara manusia yang witty, bukan nalar anjing.
+1. **23,5 — PEMENANG (158 char)** "★★★★☆ I've been 'rushed to the
+   vet' 11 times this year so he can skip work. I'm in perfect
+   health. Four stars for the sofa days. Would be dying again
+   Tuesday."
+   A5 B5 C4,5 D4,5 E4,5. Anjing sebagai surat sakit palsu owner:
+   observasi segar yang belum jadi trope, joke penuh di klausa
+   pertama, angka ganjil-presisi 11x, nalar anjing deadpan ("perfect
+   health" lalu bersedia "dying again Tuesday" — verdict reviewer
+   "would return" dipelintir jadi kesediaan sakit lagi). Bentuk Yelp
+   utuh: rating + alasan rating + would-return. Beda total dari
+   mekanisme incumbent (tidak ada transaksi diam/makanan).
+2. 23,0 (165) "★★★★☆ He straps his watch to my collar for his 10,000
+   steps, then brags at dinner. I did 63 laps to the fence. Four
+   stars; the athlete of this house gets no pudding."
+   A5 B4,5 C4,5 D4,5 E4,5. Kecurangan step-counter segar dan
+   spesifik, kalah tipis: punchline pudding lebih lembut dan baris
+   lebih panjang dari pemenang.
+3. 22,5 (153) "★★★★☆ On video calls he holds me up and his mother
+   asks if I'm eating. I am, so she sends chicken. Five stars for
+   Grandma; he's just the delivery driver."
+   A5 B4,5 C4 D4,5 E4,5. Hangat dan terpaku, tapi tawa lebih
+   sentimental; rating lima bintang mengaburkan verdict soal owner.
+4. 22,5 (141) "★★★★☆ He wakes me at 3:12 a.m. to check I'm breathing,
+   then pays half a biscuit in apology. I now snore on purpose. Four
+   stars; rent is rent."
+   A5 B4,5 C4,5 D4,5 E4. Kuat, tapi nalar transaksionalnya (dengkur
+   ditukar biskuit) berkerabat dengan mekanisme incumbent.
+5. 22,5 (146) "★★★★☆ He practises quitting his job on me every
+   Sunday. I've heard the speech 34 times; his boss hasn't. Four
+   stars. I am, apparently, management."
+   A5 B4,5 C4 D4,5 E4,5. Segar; "management" suara manusia witty.
+6. 22,0 (150) "★★★★☆ He leaves the news on 'so I won't feel alone,'
+   then asks what happened. Sir, I watched a flood. Four stars;
+   terrible small talk, excellent sofa."
+   A5 B4,5 C4 D4 E4,5. TV-babysitter dikenal; flood menyelamatkan.
+7. 22,0 (140) "★★★★☆ He counts the treats in the jar nightly and
+   says nine. There were twelve this morning. Four stars for a man
+   who does his maths slowly."
+   A5 B4,5 C4,5 D4 E4. Pengakuan pencuri rapi, verdict tipis.
+8. 22,0 (138) "★★★★☆ His password is my name plus 2019, and he
+   whispers it at the bank. I could empty the account. I have no
+   thumbs and excellent morals."
+   A5 B4,5 C4 D4,5 E4. Spesifik, tapi joke thumbs sudah stok.
+9. 21,5 (141) "★★★★☆ He bought a robot to eat crumbs and named it
+   Colin. Colin gets charged nightly; I get told to move. We both
+   know who'd survive outside."
+   A5 B4 C4,5 D4,5 E3,5. Colin lucu, verdict Yelp hilang.
+10. 21,5 (140) "★★★★☆ He pays £38 a month in case I eat a sock. I've
+    eaten two. He calls it insurance; I call it a subscription I
+    intend to use. Four stars."
+    A5 B4,5 C4 D4,5 E3,5. Joke asuransi segar, ekornya penjelasan.
+11. 21,5 (139) "★★★★☆ He installed a camera to watch me while he's
+    out. Mostly it watches him return for his keys, twice. I wag. He
+    waves back. Four stars."
+    A5 B4 C4,5 D4 E4. Manis, tawa kecil.
+12. 21,5 (140) "★★★★☆ When the doorbell rings he whispers 'we're not
+    in' and crawls past the window. I bark once, as head of security.
+    He calls it betrayal."
+    A5 B4,5 C4,5 D4 E3,5. Adegan hidup, tanpa rating/verdict akhir.
+13. 21,0 (129) "★★★★☆ He has 214 photos of me asleep and none awake,
+    because awake I move. Four stars; I am not a model, I am a
+    rumour with ears."
+    A5 B4 C4 D4,5 E3,5. Angka bagus, punchline puitis bukan tawa.
+14. 21,0 (146) "★★★★☆ Every walk I bring home one perfect stick.
+    Every Friday he throws out seven perfect sticks. Four stars; this
+    is a stick laundry, not a home."
+    A5 B4 C4,5 D4,5 E3. Premis stick stok, metafora dipaksakan.
 
-## Kandidat (14, mekanisme berbeda)
+## Keputusan: REPLACE (23,5 >= 22,5; +2,5 di atas incumbent 21)
 
-1. **23,5 — PEMENANG (132 char)** "★★★★☆ 'We don't beg,' he said,
-   eating crisps over the sink at 2 a.m. My silence cost one crisp.
-   Four stars; the fifth is hush money."
-   A5 B4,5 C4,5 D5 E4,5. Hipokrisi aturan rumah tertangkap basah di
-   klausa pertama; anjing menalar transaksional (diam dijual seharga
-   satu crisp — angka presisi ganjil); sink + 2 a.m. terpaku satu
-   rumah; rating itu sendiri punchline-nya (bentuk Yelp jadi joke,
-   bukan hiasan). Painful realism: semua owner pernah makan di atas
-   sink tengah malam sambil melarang anjing begging.
-2. 22,5 (152) "★★★★☆ He cried at a film about a dog, then left me in
-   the rain while he checked the same pocket twice for keys. I dried
-   on his jumper. Forgiven, mostly." A5 B4,5 C4,5 D4,5 E4.
-   Painful realism kuat, tapi tawa lebih lembut dari incumbent.
-3. 22,5 (140) "★★★★☆ Says I'm 'too old for the stairs,' carries me up
-   like luggage, then lets me steal his pillow. Dignity: gone.
-   Pillow: warm. Would stay." A5 B4 C4,5 D4,5 E4,5. Hangat, verdict
-   Yelp bagus ("Would stay"), laugh kurang tajam.
-4. 22,0 (152) "★★★★☆ He apologises to furniture he bumps, but steps
-   over me like a rug that snores, then moves so I get the warm side.
-   Manners for chairs. Love for me." A5 B4,5 C4 D4 E4,5. Observasi
-   segar, ekornya sentimental bukan punch.
-5. 22,0 (138) "★★★★☆ Locks the bin, calls me a thief, then leaves
-   chicken bones at nose height 'to cool.' This is entrapment.
-   Delicious, warm entrapment." A5 B4,5 C4 D4,5 E4. "Entrapment"
-   suara pengacara; tulang ayam = detail yang bisa dibaca juri
-   sebagai bahaya, bukan komedi.
-6. 22,0 (143) "★★★★☆ He buys me a £40 orthopaedic bed, then sleeps
-   diagonally across mine. Five stars for the floor beside him; one
-   off for snoring in my ear." A5 B4 C4 D4,5 E4,5. Aritmetika rating
-   rapi tapi premis bed-stealing stok.
-7. 21,5 (139) "★★★☆☆ He taught me 'leave it,' then left his sandwich
-   on the coffee table and went to shower. We are both still
-   learning. I learned faster." A4,5 B4,5 C4 D4,5 E4. Sandwich di
-   meja = stok; tidak ada hal yang membuat anjing kembali.
-8. 21,5 (142) "★★★★☆ Came home with a puppy smell and a guilty face,
-   said it was 'just the park.' I checked his shoes. The park has a
-   name and wears perfume." A5 B4,5 C4 D4 E4. Mekanisme cemburu-bau
-   yang sama dengan incumbent — derivatif, kalah segar head-to-head.
-9. 21,5 (140) "★★★★☆ Says 'walkies' in the voice, then answers emails
-   for 40 minutes in his coat. I have aged. I would still follow that
-   coat into the sea." A5 B4 C4,5 D4 E4. Delay walkies stok.
-10. 21,5 (141) "★★★★☆ Throws the ball, then hides it behind his back
-    like I've never met a hand. I forgive him nightly for one (1)
-    corner of his pizza crust." A5 B4 C4,5 D4 E4. Trik bola stok;
-    pizza crust mengulang toast crust incumbent lebih lemah.
-11. 21,5 (132) "★★★★☆ He says 'five more minutes' to the alarm, then
-    to me, then to the kettle. All his minutes are lies except the one
-    with cheese." A5 B4 C4 D4,5 E4. Rule-of-three rapi, punch cheese
-    generik.
-12. 21,0 (148) "★★★★☆ He talks to me in full sentences, then acts
-    betrayed when I understand 'vet.' I also understood 'biscuit.'
-    That one he spelled. B-I-S-C-U-I-T." A5 B4,5 C4 D3,5 E4. Joke
-    ejaan biscuit sudah stok di meme anjing.
-13. 21,0 (145) "★★★☆☆ 'Who's a good boy?' he asks daily, then never
-    writes down the answer. The cat has a name tag. I have a nickname
-    and a closed bathroom door." A5 B4 C4 D4,5 E3,5. Pahit tapi tanpa
-    hal yang membuat kembali; verdict Yelp tipis.
-14. 21,0 (133) "★★★☆☆ Says the couch is 'not for dogs,' then naps on
-    my bed because it's 'near the radiator.' The radiator, apparently,
-    is also mine." A5 B4 C4 D4,5 E3,5. Premis couch/bed stok.
-
-## Keputusan: REPLACE (+1,5 persis di ambang)
-
-Pemenang kandidat 1, 23,5 vs incumbent 22,0. Menang di tiga kriteria
-yang brief urutkan di atas bentuk: observasi lebih segar (hipokrisi
-sink 2 a.m. vs cemburu bau yang sudah jadi trope), suara anjing lebih
-utuh (transaksi diam-seharga-satu-crisp adalah nalar hewan), dan
-joke mendarat di klausa pertama dengan rating sebagai punchline —
-persis yang brief minta. Juga 18 char lebih pendek (tie-break ukuran
-lebih kecil). Risiko jujur: "hush money" frasa manusia; diterima
-karena itu suara reviewer Yelp-nya, dan nalar di baliknya (diam
-ditukar makanan) tetap nalar anjing.
+Pemenang kandidat 1. Menang di kriteria urutan atas brief: observasi
+paling segar di daftar (anjing sebagai alibi sakit owner, bukan
+keluhan makanan/walk), joke mendarat di klausa pertama persis seperti
+diminta brief, suara anjing deadpan utuh, dan bentuk Yelp lengkap
+(rating, alasan, would-return versi anjing). Risiko jujur: 158 char
+lebih panjang dari incumbent 132 (tie-break ukuran hanya untuk skor
+persis sama) dan "skip work" butuh inferensi satu langkah — diterima
+karena inferensi itu justru tawanya, dan terbaca sekali jalan.
