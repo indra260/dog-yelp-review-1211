@@ -1,56 +1,96 @@
-# Internal duel — Your Dog's One-Line Yelp Review of Living With You
+# Duel internal dog1211 v2 — 12 Des 2026 (R1 cutoff 01:13 WIB)
 
-Thesis: a dog audits its owner the way a diner audits a restaurant, using
-the one sense a human reviewer would not lead with — smell — and forgives
-everything for a toast crust.
+Rubrik juri brief (skor /25, 5 kriteria x 5):
+A = review Yelp hidup bersama owner dari POV anjing;
+B = tawa asli dari observasi segar (bukan pun walk / keluhan kibble stok);
+C = suara anjing utuh (nalar hewan soal rumahnya, bukan impresi manusia);
+D = terpaku satu rumah tangga (kebiasaan/objek/angka spesifik);
+E = bentuk Yelp (rating/verdict) + joke mendarat awal, bukan klausa akhir.
 
-Judge rubric (from the kit brief, in order): (1) Yelp-style review of life
-with the owner from the dog's point of view; (2) a real laugh from a fresh
-observation, not a walks pun or a stock kibble complaint; (3) dog voice
-end to end, an animal reasoning about its household; (4) pinned to one
-household by a named habit, object, or neighbour; (5) Yelp shape — rating
-or verdict — without crowding out the joke. The brief also warns that a
-review landing its joke early beats one saving it for a final clause, so
-every candidate opens with its rating and its complaint. Gate: 1–199
-characters. Each candidate scored /5 per criterion, /25 total, blind to
-authorship preference (order below is the order scored, not ranked).
+Ambang REPLACE: kandidat menang incumbent >= +1,5. Skor terkalibrasi
+melawan incumbent, bukan absolut — incumbent memang kuat (bau spaniel
+orang asing + toast crust), jadi mayoritas kandidat kalah darinya.
 
-| # | Candidate | POV | Laugh | Dog voice | Specific | Yelp/early | Total |
-|---|-----------|-----|-------|-----------|----------|------------|-------|
-| 1 | ★★★★☆ He leaves for 8 hours, comes home smelling of a stranger's spaniel, calls it 'work' — then shares his toast crust like that settles it. It does. | 5 | 5 | 5 | 5 | 4 | 24 |
-| 2 | ★★★☆☆ Promised a walk, drove to a bath, charged me in dignity; apology was one (1) cheese cube. I accepted. I always accept. | 5 | 4 | 4 | 4 | 4 | 21 |
-| 3 | ★★★★☆ Steps over me 14 times a day but apologises to the vacuum he bumps; at 11pm he lifts the blanket corner without being asked. Would live here again. | 5 | 5 | 4 | 5 | 4 | 23 |
-| 4 | ★★★☆☆ He laughs at a glowing rectangle for 2 hours, then asks why I'm staring; the rectangle never shares its chicken. I win on chicken. | 4 | 4 | 3 | 4 | 3 | 18 |
-| 5 | ★★★★★ He pretends the dropped sausage was an accident. We both know. We do this every Sunday. Best restaurant in town. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 6 | ★★☆☆☆ A bell rings, I defend the house, he shouts my name instead of thanking me; the intruder brings pizza. Security is unappreciated, dinner is not. | 5 | 4 | 4 | 4 | 3 | 20 |
-| 7 | ★★★★☆ He says 'last bite' then eats it himself, every night since 2019; still, he warmed my towel in the thunderstorm. Management is a liar, but he's my liar. | 5 | 4 | 4 | 5 | 3 | 21 |
-| 8 | ★★★☆☆ I guard the window from squirrels 9 hours a day, unpaid, and he naps through my reports; dinner, however, arrives in a bowl with my name on it. | 5 | 3 | 4 | 4 | 3 | 19 |
-| 9 | ★★★☆☆ He throws the ball 3 times, then pretends his arm is broken; somehow it heals the second the cheese drawer opens. Management lies, snacks excellent. | 5 | 4 | 3 | 4 | 4 | 20 |
-| 10 | ★★★★☆ The neighbour's cat sits on our fence at 7:03 daily and management does nothing; but he carries me past the scary drain. Loyal, cowardly, warm. | 5 | 4 | 4 | 5 | 3 | 21 |
-| 11 | ★★★☆☆ Breakfast is 6:40 sharp, dinner whenever his meeting ends, and he calls the vet 'the groomer' like I can't smell fear. Service inconsistent, lap excellent. | 5 | 4 | 4 | 4 | 3 | 20 |
-| 12 | ★★★★☆ Called 'good boy' 31 times before noon for doing nothing; standards here are low, the sofa is warm, and nobody checks my references. | 4 | 4 | 3 | 4 | 4 | 19 |
-| 13 | ★★★☆☆ My bed is beside his, my bowl is labelled, and yet he acts surprised I'm in every photo. Rent is belly rubs; he pays late, in full, during the news. | 4 | 3 | 3 | 5 | 3 | 18 |
-| 14 | ★★★★☆ Heated floors, a 3am sigh treated as a medical emergency only when guests stay over, and gravy on Sundays. Would renew the lease, reluctantly, forever. | 4 | 3 | 3 | 5 | 4 | 19 |
+## Incumbent (150 char) — 22,0/25
 
-## Top-three pairwise
+"★★★★☆ He leaves for 8 hours, comes home smelling of a stranger's
+spaniel, calls it 'work' — then shares his toast crust like that
+settles it. It does."
+A5 B4,5 C4 D4,5 E4. Kelemahan: punchline "It does" disimpan di klausa
+terakhir (brief eksplisit: joke awal mengalahkan joke klausa akhir),
+dan "calls it 'work'" suara manusia yang witty, bukan nalar anjing.
 
-- #1 vs #3 (24 vs 23): the vacuum line has the cleaner Yelp verdict
-  ("Would live here again"), but its reasoning is a human's — apologising
-  to furniture is observed, not smelled. #1 reasons the way a dog would:
-  the evidence is a stranger's spaniel on his clothes, the alibi is
-  'work', and the settlement is a toast crust. Criterion 3 decides it.
-- #1 vs #5 (24 vs 22): the sausage conspiracy is the most quotable and
-  the shortest, but dropped food is the closest thing here to a stock
-  dog trope, and Sunday sausage pins the household less sharply than a
-  named breed, an 8-hour absence, and a crust. Criteria 2 and 4 decide.
-- #3 vs #5 (23 vs 22): vacuum wins on specificity (14 step-overs, 11pm
-  blanket corner) despite the weaker dog-voice.
+## Kandidat (14, mekanisme berbeda)
 
-## Winner
+1. **23,5 — PEMENANG (132 char)** "★★★★☆ 'We don't beg,' he said,
+   eating crisps over the sink at 2 a.m. My silence cost one crisp.
+   Four stars; the fifth is hush money."
+   A5 B4,5 C4,5 D5 E4,5. Hipokrisi aturan rumah tertangkap basah di
+   klausa pertama; anjing menalar transaksional (diam dijual seharga
+   satu crisp — angka presisi ganjil); sink + 2 a.m. terpaku satu
+   rumah; rating itu sendiri punchline-nya (bentuk Yelp jadi joke,
+   bukan hiasan). Painful realism: semua owner pernah makan di atas
+   sink tengah malam sambil melarang anjing begging.
+2. 22,5 (152) "★★★★☆ He cried at a film about a dog, then left me in
+   the rain while he checked the same pocket twice for keys. I dried
+   on his jumper. Forgiven, mostly." A5 B4,5 C4,5 D4,5 E4.
+   Painful realism kuat, tapi tawa lebih lembut dari incumbent.
+3. 22,5 (140) "★★★★☆ Says I'm 'too old for the stairs,' carries me up
+   like luggage, then lets me steal his pillow. Dignity: gone.
+   Pillow: warm. Would stay." A5 B4 C4,5 D4,5 E4,5. Hangat, verdict
+   Yelp bagus ("Would stay"), laugh kurang tajam.
+4. 22,0 (152) "★★★★☆ He apologises to furniture he bumps, but steps
+   over me like a rug that snores, then moves so I get the warm side.
+   Manners for chairs. Love for me." A5 B4,5 C4 D4 E4,5. Observasi
+   segar, ekornya sentimental bukan punch.
+5. 22,0 (138) "★★★★☆ Locks the bin, calls me a thief, then leaves
+   chicken bones at nose height 'to cool.' This is entrapment.
+   Delicious, warm entrapment." A5 B4,5 C4 D4,5 E4. "Entrapment"
+   suara pengacara; tulang ayam = detail yang bisa dibaca juri
+   sebagai bahaya, bukan komedi.
+6. 22,0 (143) "★★★★☆ He buys me a £40 orthopaedic bed, then sleeps
+   diagonally across mine. Five stars for the floor beside him; one
+   off for snoring in my ear." A5 B4 C4 D4,5 E4,5. Aritmetika rating
+   rapi tapi premis bed-stealing stok.
+7. 21,5 (139) "★★★☆☆ He taught me 'leave it,' then left his sandwich
+   on the coffee table and went to shower. We are both still
+   learning. I learned faster." A4,5 B4,5 C4 D4,5 E4. Sandwich di
+   meja = stok; tidak ada hal yang membuat anjing kembali.
+8. 21,5 (142) "★★★★☆ Came home with a puppy smell and a guilty face,
+   said it was 'just the park.' I checked his shoes. The park has a
+   name and wears perfume." A5 B4,5 C4 D4 E4. Mekanisme cemburu-bau
+   yang sama dengan incumbent — derivatif, kalah segar head-to-head.
+9. 21,5 (140) "★★★★☆ Says 'walkies' in the voice, then answers emails
+   for 40 minutes in his coat. I have aged. I would still follow that
+   coat into the sea." A5 B4 C4,5 D4 E4. Delay walkies stok.
+10. 21,5 (141) "★★★★☆ Throws the ball, then hides it behind his back
+    like I've never met a hand. I forgive him nightly for one (1)
+    corner of his pizza crust." A5 B4 C4,5 D4 E4. Trik bola stok;
+    pizza crust mengulang toast crust incumbent lebih lemah.
+11. 21,5 (132) "★★★★☆ He says 'five more minutes' to the alarm, then
+    to me, then to the kettle. All his minutes are lies except the one
+    with cheese." A5 B4 C4 D4,5 E4. Rule-of-three rapi, punch cheese
+    generik.
+12. 21,0 (148) "★★★★☆ He talks to me in full sentences, then acts
+    betrayed when I understand 'vet.' I also understood 'biscuit.'
+    That one he spelled. B-I-S-C-U-I-T." A5 B4,5 C4 D3,5 E4. Joke
+    ejaan biscuit sudah stok di meme anjing.
+13. 21,0 (145) "★★★☆☆ 'Who's a good boy?' he asks daily, then never
+    writes down the answer. The cat has a name tag. I have a nickname
+    and a closed bathroom door." A5 B4 C4 D4,5 E3,5. Pahit tapi tanpa
+    hal yang membuat kembali; verdict Yelp tipis.
+14. 21,0 (133) "★★★☆☆ Says the couch is 'not for dogs,' then naps on
+    my bed because it's 'near the radiator.' The radiator, apparently,
+    is also mine." A5 B4 C4 D4,5 E3,5. Premis couch/bed stok.
 
-#1, 24/25, 150 characters — inside the 1–199 gate with the joke in the
-first clause: rating, 8-hour absence, foreign spaniel, 'work' alibi, then
-the toast-crust settlement and the two-word verdict, "It does." The four
-stars (not five) are the review: betrayal noted, forgiveness total.
-No further polish: every cut tried in revision removed either the breed,
-the hours, or the crust — the three details the rubric rewards.
+## Keputusan: REPLACE (+1,5 persis di ambang)
+
+Pemenang kandidat 1, 23,5 vs incumbent 22,0. Menang di tiga kriteria
+yang brief urutkan di atas bentuk: observasi lebih segar (hipokrisi
+sink 2 a.m. vs cemburu bau yang sudah jadi trope), suara anjing lebih
+utuh (transaksi diam-seharga-satu-crisp adalah nalar hewan), dan
+joke mendarat di klausa pertama dengan rating sebagai punchline —
+persis yang brief minta. Juga 18 char lebih pendek (tie-break ukuran
+lebih kecil). Risiko jujur: "hush money" frasa manusia; diterima
+karena itu suara reviewer Yelp-nya, dan nalar di baliknya (diam
+ditukar makanan) tetap nalar anjing.
